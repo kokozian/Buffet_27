@@ -9,3 +9,81 @@ info = stock.info
 print(info["longName"])
 print(info["website"])
 print("GOOGL Current Price:", current_price)
+
+stock = yf.Ticker("NVDA")
+current_price = stock.history(period="1d")["Close"].iloc[-1]
+info = stock.info
+
+print(info["longName"])
+print(info["website"])
+print("GOOGL Current Price:", current_price)
+
+stock = yf.Ticker("ANT")
+current_price = stock.history(period="1d")["Close"].iloc[-1]
+info = stock.info
+print(info["longName"])
+print(info["website"])
+print("GOOGL Current Price:", current_price)
+
+stock = yf.Ticker("SNDK")
+current_price = stock.history(period="1d")["Close"].iloc[-1]
+info = stock.info
+print(info["longName"])
+print(info["website"])
+print("GOOGL Current Price:", current_price)
+
+stock = yf.Ticker("INTC")
+current_price = stock.history(period="1d")["Close"].iloc[-1]
+info = stock.info
+print(info["longName"])
+print(info["website"])
+print("GOOGL Current Price:", current_price)
+
+stock = yf.Ticker("GRAB")
+current_price = stock.history(period="1d")["Close"].iloc[-1]
+info = stock.info
+print(info["longName"])
+print(info["website"])
+print("GOOGL Current Price:", current_price)
+
+stock = yf.Ticker("F")
+current_price = stock.history(period="1d")["Close"].iloc[-1]
+info = stock.info
+print(info["longName"])
+print(info["website"])
+print("GOOGL Current Price:", current_price)
+
+stock = yf.Ticker("IREN")
+current_price = stock.history(period="1d")["Close"].iloc[-1]
+info = stock.info
+print(info["longName"])
+print(info["website"])
+print("GOOGL Current Price:", current_price)
+
+stock = yf.Ticker("SPCX")
+current_price = stock.history(period="1d")["Close"].iloc[-1]
+info = stock.info
+print(info["longName"])
+print(info["website"])
+print("GOOGL Current Price:", current_price)
+
+stock = yf.Ticker("PATH")
+current_price = stock.history(period="1d")["Close"].iloc[-1]
+info = stock.info
+print(info["longName"])
+print(info["website"])
+print("GOOGL Current Price:", current_price)
+
+stock = yf.Ticker("RIG")
+current_price = stock.history(period="1d")["Close"].iloc[-1]
+info = stock.info
+print(info["longName"])
+print(info["website"])
+print("GOOGL Current Price:", current_price)
+
+stock = yf.Ticker("SOFI")
+current_price = stock.history(period="1d")["Close"].iloc[-1]
+info = stock.info
+print(info["longName"])
+print(info["website"])
+print("GOOGL Current Price:", current_price)
